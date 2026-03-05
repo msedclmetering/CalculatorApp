@@ -10,6 +10,8 @@ public class CalculatorMain {
 		CalculatorUtil calculatorUtil= new CalculatorUtil();
 		System.out.println("Addition = " + calculatorUtil.addition(10,20));
 
+		//CalculatorUtil calculatorUtil= new CalculatorUtil();
+		System.out.println("Subtractoin = " + calculatorUtil.subtraction(10,20));
 	}
 
 }

@@ -4,7 +4,7 @@ public class CalculatorUtil {
 public int addition (int n1, int n2)
     {	
 
-	System.out.println("Adding two number-Vinod " );
+	System.out.println("Adding two number-Maruti " );
 	
 	
 
